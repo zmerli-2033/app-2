@@ -1,0 +1,12 @@
+.App {
+font-family: sans-serif;
+text-align: center;
+}
+.class1{
+list-style:none ;
+color:green
+}
+.active {
+background-color: #666;
+color: white;
+}
